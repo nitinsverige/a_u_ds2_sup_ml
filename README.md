@@ -27,7 +27,7 @@ Results in this README were produced with pandas 3.0, scikit-learn 1.9 and matpl
 
 Stack Overflow Annual Developer Survey 2025 (`results_25.txt`, 49,191 rows x 172 columns): <https://github.com/StackExchange/Survey/tree/main/packages/archive/2025>
 
-The file is about 140 MB, above GitHub's 100 MB limit, so **it is not stored in this repo** (`data/` is git-ignored). 
+The file is about 140 MB, above GitHub's 100 MB limit, so **it is not stored in this repo**. 
 We have uploaded the zipped data file in data folder as a back up.
 You could download it and save it as `data/results_25.txt` before running the ipynb notebook.
 
