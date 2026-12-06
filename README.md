@@ -36,6 +36,7 @@ You could download it and save it as `data/results_25.txt` before running the ip
 | File | Description |
 |---|---|
 | `data` | Keeps the zipped txt raw data file |
+| `LICENSE` | MIT License |
 | `.gitignore` | Keeps the large raw data file out of the repo |
 | `README.md` | Motivation, libraries, files, results, acknowledgments |
 | `requirements.txt` | Python dependencies |
@@ -43,15 +44,7 @@ You could download it and save it as `data/results_25.txt` before running the ip
 
 
 
-my-project/
-│
-├── data/
-│   └── zipped sample.csv # Original datasets (not uploaded)
-│
-├── .gitignore
-├── README.md
-├── requirements.txt
-└── stackexchange2025_work.ipynb
+
 
 
 ## How the work follows CRISP-DM
